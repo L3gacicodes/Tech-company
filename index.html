@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legacy IT – Tech Solutions</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- AOS (Animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+  <body class="light-mode">
+
+    <!-- Streak Tracker -->
+    <div class="streak-tracker">
+        <div class="shawarma-progress">
+            <svg class="shawarma-svg" viewBox="0 0 120 120">
+                <defs>
+                    <linearGradient id="shawarmaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#FF4DA6"/>
+                        <stop offset="100%" style="stop-color:#28A745"/>
+                    </linearGradient>
+                </defs>
+                <!-- Shawarma shape (irregular) -->
+                <ellipse cx="60" cy="60" rx="50" ry="55" class="shawarma-bg"/>
+                <ellipse cx="60" cy="60" rx="50" ry="55" class="shawarma-fill" id="shawarmaProgress"/>
+            </svg>
+            <div class="streak-number" id="streakNumber">0</div>
+        </div>
+        <div class="streak-label">Day Streak 🔥</div>
+    </div>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-transparent py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <div class="brand-badge">LI</div>
+        <div>
+          <div class="fw-bold">Legacy IT</div>
+          <small class="text-muted">Learn Tech. Build Legacy.</small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#solutions">Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3"><button class="btn btn-primary btn-cta" id="loginBtn">Login</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="hero-title">Legacy IT — Learn Tech. Build Legacy.</h1>
+          <p class="lead hero-sub">
+            Tech education & innovative IT solutions for Nigeria’s Gen Z future. Short courses, practical projects, industry mentors.
+          </p>
+          <div class="d-flex gap-2">
+            <a class="btn btn-cta btn-lg" href="#courses">Explore Courses</a>
+            <a class="btn btn-outline-cta btn-lg" href="#solutions">Our Solutions</a>
+          </div>
+
+          <div class="mt-4 row g-3">
+            <div class="col-6 col-md-4">
+              <div class="stat-card">
+                <div class="stat-number">120+</div>
+                <div class="stat-label">Courses</div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="stat-card">
+                <div class="stat-number">5k+</div>
+                <div class="stat-label">Learners</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="stat-card">
+                <div class="stat-number">Lagos</div>
+                <div class="stat-label">HQ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+       
+<!-- COURSES -->
+  <section id="courses" class="py-6">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="section-title">Courses</h2>
+        <div>
+          <select id="filterCourse" class="form-select form-select-sm">
+            <option value="all">All categories</option>
+            <option value="web">Web Development</option>
+            <option value="data">Data & AI</option>
+            <option value="infra">Cloud & DevOps</option>
+            <option value="block">Blockchain</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row g-4" id="coursesGrid">
+        <!-- Course Card (sample) -->
+        <div class="col-md-6 col-lg-4 course-card" data-category="web">
+          <div class="card h-100 shadow-sm">
+            <img class="card-img-top" src="data:image/svg+xml;utf8,
+              <svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'>
+                <rect width='100%' height='100%' fill='%23f8f0ff'/>
+                <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='20' fill='%23888'>AI image placeholder: "Nigerian Gen Z coding together on laptops, futuristic, bright, vector-style" </text>
+              </svg>"
+              alt='AI prompt: "Nigerian Gen Z coding together on laptops, futuristic, bright, vector-style"'>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Front-end Web Dev (React)</h5>
+              <p class="card-text text-muted small">Build interactive UI with React, modern JS, and responsive design.</p>
+
+              <div class="mt-auto">
+                <button class="btn btn-outline-primary btn-sm view-outline" data-bs-toggle="collapse" data-bs-target="#outline1">
+                  View Outline
+                </button>
+              </div>
+
+              <div class="collapse mt-3" id="outline1">
+                <div class="card card-body small course-outline">
+                  <strong>Course Overview</strong>
+                  <ul>
+                    <li>Module 1 — HTML/CSS fundamentals, responsive layouts</li>
+                    <li>Module 2 — JavaScript & ES6 features</li>
+                    <li>Module 3 — React fundamentals: components, props, state</li>
+                    <li>Module 4 — Hooks, routing, and state management</li>
+                    <li>Module 5 — Project: Build a multi-page app + deploy</li>
+                  </ul>
+
+                  <strong>What you'll learn</strong>
+                  <p>Hands-on React skills to build portfolio-ready projects, deploy to Vercel/Netlify, and interview prep for Nigerian junior roles.</p>
+
+                  <strong>Why it matters in Nigeria</strong>
+                  <p>Front-end roles are booming in Lagos and remote work streams pay competitive salaries; this course focuses on real projects and freelancing tips.</p>
+
+                  <div class="d-flex justify-content-between mt-3">
+                    <span class="text-muted small">Duration: 8 weeks</span>
+                    <button class="btn btn-sm btn-success enroll-btn">Enroll</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional sample course cards (duplicate structure) -->
+        <div class="col-md-6 col-lg-4 course-card" data-category="data">
+          <div class="card h-100 shadow-sm">
+            <img class="card-img-top" src="data:image/svg+xml;utf8,
+              <svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'>
+                <rect width='100%' height='100%' fill='%23f0fff5'/>
+                <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='20' fill='%23888'>AI image placeholder: "Young african student analyzing data visualizations on screen" </text>
+              </svg>"
+              alt='AI prompt: "Young african student analyzing data visualizations on screen"'>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Data Science & ML</h5>
+              <p class="card-text text-muted small">Pandas, scikit, model building and deployment.</p>
+              <div class="mt-auto">
+                <button class="btn btn-outline-primary btn-sm view-outline" data-bs-toggle="collapse" data-bs-target="#outline2">View Outline</button>
+              </div>
+
+              <div class="collapse mt-3" id="outline2">
+                <div class="card card-body small course-outline">
+                  <strong>Course Overview</strong>
+                  <ul>
+                    <li>Week 1 — Python & data wrangling</li>
+                    <li>Week 2 — Statistics & EDA</li>
+                    <li>Week 3 — Supervised learning</li>
+                    <li>Week 4 — Model deployment & MLOps basics</li>
+                  </ul>
+                  <p class="mb-0"><strong>Duration:</strong> 10 weeks • <strong>Project:</strong> Predict loan default in a Nigerian dataset</p>
+                  <div class="d-flex justify-content-end mt-3">
+                    <button class="btn btn-sm btn-success enroll-btn">Enroll</button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-card" data-category="block">
+          <div class="card h-100 shadow-sm">
+            <img class="card-img-top" src="data:image/svg+xml;utf8,
+              <svg xmlns='http://www.w3.org/2000/svg' width='800' height='400'>
+                <rect width='100%' height='100%' fill='%23fff0f0'/>
+                <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='20' fill='%23888'>AI image placeholder: "Blockchain workshop in Lagos, young developers learning smart contracts" </text>
+              </svg>"
+              alt='AI prompt: "Blockchain workshop in Lagos, young developers learning smart contracts"'>
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Blockchain & Web3</h5>
+              <p class="card-text text-muted small">Smart contracts, Solidity, tokenomics.</p>
+              <div class="mt-auto">
+                <button class="btn btn-outline-primary btn-sm view-outline" data-bs-toggle="collapse" data-bs-target="#outline3">View Outline</button>
+              </div>
+
+              <div class="collapse mt-3" id="outline3">
+                <div class="card card-body small course-outline">
+                  <strong>Course Overview</strong>
+                  <ol>
+                    <li>Intro to Blockchain & Ethereum</li>
+                    <li>Solidity syntax & smart contract patterns</li>
+                    <li>Testing, audits & deployment</li>
+                    <li>Real-world project: Launch a token + dApp</li>
+                  </ol>
+                  <div class="d-flex justify-content-between mt-3">
+                    <span class="text-muted small">Duration: 6 weeks</span>
+                    <button class="btn btn-sm btn-success enroll-btn">Enroll</button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Solutions Section -->
+  <section class="services-section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Our Tech Solutions</h2>
+        <p>Explore the innovative solutions we provide to empower Nigeria’s digital future.</p>
+      </div>
+
+      <div class="row">
+        
+        <!-- Custom Software Development -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-code"></i></div>
+            <h3 class="service-title">Custom Software Development</h3>
+            <p class="service-description">Tailored software solutions for your business needs.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Web & Mobile Applications</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> E-commerce Platforms</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Business Management Systems</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> API Development & Integration</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+        <!-- IT Consulting -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3 class="service-title">IT Consulting</h3>
+            <p class="service-description">Expert guidance to optimize and scale your IT infrastructure.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Digital Transformation Strategy</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Infrastructure Planning</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Process Automation</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Risk & Compliance</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+        <!-- Blockchain Solutions -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-cubes"></i></div>
+            <h3 class="service-title">Blockchain Solutions</h3>
+            <p class="service-description">Leverage blockchain for transparency and trust in your systems.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Smart Contracts</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Crypto Payment Integration</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Decentralized Apps (dApps)</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Blockchain Consulting</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+        <!-- Cloud & Infrastructure -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-cloud"></i></div>
+            <h3 class="service-title">Cloud & Infrastructure</h3>
+            <p class="service-description">Scalable cloud solutions to power modern businesses.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Cloud Migration</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Infrastructure as a Service</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> DevOps & Automation</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> 24/7 Cloud Monitoring</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+        <!-- Cybersecurity -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="500">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3 class="service-title">Cybersecurity</h3>
+            <p class="service-description">Protect your business with world-class security measures.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Threat Detection</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Data Encryption</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Penetration Testing</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Security Training</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+        <!-- Data & Analytics -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+            <h3 class="service-title">Data & Analytics</h3>
+            <p class="service-description">Turn raw data into actionable business insights.</p>
+            <div class="service-details">
+              <hr>
+              <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Business Intelligence</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Data Visualization</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Predictive Analytics</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> AI & Machine Learning</li>
+              </ul>
+            </div>
+            <button class="btn toggle-details w-100"><i class="fas fa-chevron-down me-2"></i> View More</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-6">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <h2 class="section-title">About Legacy IT</h2>
+          <p class="lead small">Equipping Nigeria’s youth with digital skills & tech solutions for the future. To become Africa’s leading Gen Z-driven tech hub.</p>
+
+          <h6 class="mt-4">Our Mission</h6>
+          <p class="small text-muted">Practical courses, mentorship, and enterprise-grade services built for local impact.</p>
+
+          <h6 class="mt-3">Team</h6>
+          <div class="d-flex gap-3 mt-2">
+            <div class="team-member text-center">
+              <img src="data:image/svg+xml;utf8,
+                <svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>
+                  <rect width='100%' height='100%' fill='%23fff0f8'/>
+                  <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='14' fill='%23888'>AI avatar prompt: 'Portrait of a young Nigerian software mentor, vector portrait' </text>
+                </svg>" alt="AI prompt: 'Portrait of a young Nigerian software mentor, vector portrait'" class="rounded-circle" width="72" height="72">
+              <div class="small mt-1">Yemi — Founder</div>
+            </div>
+
+            <div class="team-member text-center">
+              <img src="data:image/svg+xml;utf8,
+                <svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>
+                  <rect width='100%' height='100%' fill='%23f0fff9'/>
+                  <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='14' fill='%23888'>AI avatar prompt: 'Portrait of a female data scientist from Lagos, stylized' </text>
+                </svg>" alt="AI prompt: 'Portrait of a female data scientist from Lagos, stylized'" class="rounded-circle" width="72" height="72">
+              <div class="small mt-1">Tola — Head, Data</div>
+            </div>
+
+            <div class="team-member text-center">
+              <img src="data:image/svg+xml;utf8,
+                <svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'>
+                  <rect width='100%' height='100%' fill='%23fff6f0'/>
+                  <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='14' fill='%23888'>AI avatar prompt: 'Portrait of a blockchain developer, Lagos, stylized' </text>
+                </svg>" alt="AI prompt: 'Portrait of a blockchain developer, Lagos, stylized'" class="rounded-circle" width="72" height="72">
+              <div class="small mt-1">Ada — Blockchain</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-6">
+          <!-- AI generated illustration -->
+          <img class="img-fluid rounded" src="data:image/svg+xml;utf8,
+            <svg xmlns='http://www.w3.org/2000/svg' width='800' height='520'>
+              <rect width='100%' height='100%' fill='%23fff8f0'/>
+              <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Poppins' font-size='18' fill='%23888'>AI image placeholder: 'Nigerian Gen Z team collaborating in a tech hub, bright, vector' </text>
+            </svg>"
+            alt="AI prompt: 'Nigerian Gen Z team collaborating in a tech hub, bright, vector'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-6 bg-soft">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <form id="contactForm">
+            <div class="mb-3">
+              <label class="form-label small">Name</label>
+              <input class="form-control" id="nameIn" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Email</label>
+              <input class="form-control" type="email" id="emailIn" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Message</label>
+              <textarea class="form-control" id="messageIn" rows="4" required></textarea>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-primary">Send</button>
+              <a href="https://wa.me/+2340000000000" target="_blank" class="btn btn-outline-success">WhatsApp</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="fas fa-code"></i>
+        </div>
+        <h3 class="service-title">Custom Software Development</h3>
+        <p class="service-description">Tailored software solutions for your business needs. From web apps to enterprise systems.</p>
+        
+        <!-- Expandable Details -->
+        <div class="service-details">
+            <hr>
+            <ul class="list-unstyled service-list">
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Web & Mobile Applications</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> E-commerce Platforms</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> Business Management Systems</li>
+                <li><i class="fas fa-check-circle me-2 text-success"></i> API Development & Integration</li>
+            </ul>
+        </div>
+
+        <!-- Toggle Button -->
+        <button class="btn btn-gradient-green w-100 mt-3 toggle-details">
+            <i class="fas fa-chevron-down me-2"></i> View More
+        </button>
+    </div>
+</div>
+
+
+        <div class="col-md-6">
+          <div class="p-4 rounded border">
+            <h6>Office</h6>
+            <p class="small text-muted mb-1">Lagos & Abuja — Nigeria</p>
+            <p class="small text-muted">For partnerships and enterprise enquiries, email: <a href="mailto:hello@legacyit.ng">hello@legacyit.ng</a></p>
+            <hr>
+            <h6>Follow us</h6>
+            <div class="d-flex gap-3">
+              <a href="#" class="social">Twitter</a>
+              <a href="#" class="social">Instagram</a>
+              <a href="#" class="social">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap + AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
